@@ -56,6 +56,7 @@ if customer_age >= 18:
         print("You have 20 % Discount\n")
         print("20 % Discount For Your total Amount : ",discount_morethen_5000)
         print("Payable Amount : ",total_amount_for_20percen_duscount)
+        
         customer_pay_for_20percen_duscount = float(input("Enter your Payable amount : "))
         remaining_payable_amount = total_amount_for_20percen_duscount - customer_pay_for_20percen_duscount
         return_amount = customer_pay_for_20percen_duscount - total_amount_for_20percen_duscount
